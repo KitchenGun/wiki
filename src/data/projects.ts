@@ -1,3 +1,5 @@
+import { withBase } from '../lib/url';
+
 export const projects = [
   {
     title: '골목길: 귀흔',
@@ -22,8 +24,17 @@ export const projects = [
     status: 'Released',
   },
   {
+    title: 'FrontLine',
+    description: 'Unreal Engine 기반 개인 게임입니다. AI 에이전트와 함께 드론 재머, 샷건의 탄약·재장전·무기 교체, 열상·세대별 야시경, M72 LAW·판저파우스트 3를 기존 전투 흐름에 연결했습니다. 저는 동작 방식과 제작 방향을 정하고 실제 플레이를 보며 수정을 요청했습니다.',
+    role: 'Game Development / AI-assisted Workflow',
+    period: '2026',
+    href: withBase('/wiki/frontline-law-pzf3/'),
+    tags: ['Unreal Engine', 'Gameplay', 'Animation', 'Post Processing'],
+    status: 'In Development',
+  },
+  {
     title: 'LAST MAG',
-    description: 'Unity WebGL arena shooter prototype with three fixed-loadout classes, class skills, score/combo rules, enemy spawning, and an online leaderboard.',
+    description: 'Unity WebGL 아레나 슈터 프로토타입입니다. 3개 클래스의 고정 무장과 스킬, 점수·콤보, 적 스폰, 온라인 리더보드를 구성했습니다. 브라우저의 raw 입력 요청과 비정상 마우스 입력 필터링을 적용해 컴파일·WebGL 빌드·배포를 확인했으며, 4kHz 마우스 장시간 검증은 남아 있습니다.',
     role: 'Game Programmer / Designer',
     period: '2026',
     platform: 'WebGL',
@@ -32,8 +43,17 @@ export const projects = [
     status: 'Playable Prototype',
   },
   {
+    title: 'DualFire',
+    description: 'Unreal Engine 5.8과 Paper2D 기반 2D 스크롤 슈팅 게임입니다. Enhanced Input 기반 이동·카메라·충돌 구조에 더해, GameInstance와 Subsystem을 통해 DataTable 기반 로드아웃을 적용하도록 정리했습니다. 공식 MCP Toolset을 개발 흐름에 적용하고 Widget Blueprint 자산·C++ 바인딩·컴파일 결과를 대조했습니다.',
+    role: 'Game Programmer / Tool Integration',
+    period: '2026',
+    href: withBase('/wiki/unreal-mcp-umg-mvvm-widget-ui/'),
+    tags: ['Unreal Engine 5.8', 'Paper2D', 'Enhanced Input', 'MCP', 'UMG'],
+    status: 'Private Project',
+  },
+  {
     title: 'UnrealMCP',
-    description: 'MCP, Claude Skill, Codex, and Discord bot experiment for controlling Unreal editor tasks with natural language.',
+    description: '자연어 요청을 Unreal Editor의 에셋·Blueprint·DataTable 작업으로 연결하는 개인 R&D입니다. MCP와 Discord bot을 연동한 원격 에디터 작업을 실험하고, 이후 엔진 공식 MCP와 필요한 Toolset을 활용하는 흐름으로 확장했습니다.',
     role: 'Tool Developer',
     period: '2026',
     href: 'https://github.com/KitchenGun/UnrealMCP',
@@ -51,12 +71,20 @@ export const projects = [
   },
   {
     title: 'personal-hermes-agent',
-    description: 'Public sanitized operations profile and Job Registry for a personal AI agent, including workout/InBody logging, daily dev brief automation, and data-driven routine draft automation.',
+    description: '개인 에이전트의 Job Registry와 VM 운영 도구를 관리합니다. 공개 채용 공고 정규화·매칭, 개발 동향 수집·평가·Discord 보고를 구성하고, 인증·허용 목록·비밀정보 검사와 smoke test를 적용했습니다. 지원 여부와 개발 환경 적용은 사람이 최종 판단하도록 나눴습니다.',
     role: 'Personal R&D / Documentation',
     period: '2026',
     href: 'https://github.com/KitchenGun/personal-hermes-agent',
-    tags: ['LLM', 'Agent', 'Automation', 'Fitness', 'Research'],
+    tags: ['LLM', 'Agent', 'Automation', 'Job Registry', 'Research'],
     status: 'Published',
+  },
+  {
+    title: 'kis-trading-lab',
+    description: 'KIS Open API 기반 주식 데이터 수집·연구·모의투자 도구입니다. SQLite 데이터 파이프라인, feature·backtest·paper simulation·report를 구성하고, 운영 환경 차단과 수동 승인 경계를 적용했습니다.',
+    role: 'Personal R&D',
+    period: '2026',
+    tags: ['KIS Open API', 'SQLite', 'Backtest', 'Paper Simulation'],
+    status: 'Private Project',
   },
   {
     title: 'DX2D-METALSLUG',
